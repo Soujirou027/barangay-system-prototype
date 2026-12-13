@@ -1,0 +1,93 @@
+:root {
+  --forest: #1b3a2a;
+  --pine: #2d5a3d;
+  --moss: #8fb339;
+  --cream: #f4f1e8;
+  --text: #1f2a24;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: var(--text);
+  background: white;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--pine);
+}
+
+/* Header */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 40px;
+  background: var(--forest);
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.menu a {
+  color: #d9e6dc;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: var(--moss);
+}
+
+.menu a.active {
+  color: var(--moss);
+  font-weight: 600;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: var(--moss);
+  color: var(--forest);
+  font-weight: bold;
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #a3c94a;
+}
+
+.btn-light {
+  background: white;
+}
+
+.btn-outline {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.15);
+}

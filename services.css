@@ -1,0 +1,132 @@
+/* Page banner */
+.page-hero {
+  text-align: center;
+  padding: 56px 24px;
+  color: white;
+  background: linear-gradient(160deg, var(--forest), var(--pine));
+}
+
+.page-hero h1 {
+  margin: 0 0 8px;
+  font-size: 36px;
+}
+
+.page-hero p {
+  margin: 0;
+  color: #d9e6dc;
+}
+
+/* Section background */
+.services {
+  padding: 64px 40px;
+  background: #eef4ee;
+}
+
+/* Grid: 3 columns, 2 rows */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Cards */
+.service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 36px 28px;
+  text-align: center;
+  background: white;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(27, 58, 42, 0.06);
+  transition: background 0.25s, border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+
+/* Round icon */
+.service-card .icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 20px;
+  font-size: 32px;
+  background: linear-gradient(135deg, var(--forest), var(--moss));
+  border-radius: 50%;
+}
+
+.service-card h3 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  color: var(--forest);
+  transition: color 0.25s;
+}
+
+.service-card p {
+  flex: 1;
+  margin: 0 0 20px;
+  color: #6b7b71;
+  transition: color 0.25s;
+}
+
+/* Request now link */
+.request-link {
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--pine);
+  transition: color 0.25s;
+}
+
+.request-link:hover {
+  text-decoration: underline;
+}
+
+/* Makes the whole card clickable */
+.request-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+}
+
+/* Hover: green card */
+.service-card:hover {
+  background: var(--pine);
+  border-color: var(--moss);
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(27, 58, 42, 0.25);
+}
+
+.service-card:hover h3 {
+  color: white;
+}
+
+.service-card:hover p {
+  color: #d9e6dc;
+}
+
+.service-card:hover .request-link {
+ color: white;
+}
+
+/* Tablet: 2 columns */
+@media (max-width: 900px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Phone: 1 column */
+@media (max-width: 600px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services {
+    padding: 40px 20px;
+  }
+}

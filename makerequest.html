@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a Document - Barangay Sampaguita</title>
+  <link rel="stylesheet" href="general.css">
+  <link rel="stylesheet" href="makerequest.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="home.html" class="logo">🌲 Brgy. Sampaguita</a>
+    <nav class="menu">
+      <a href="home.html">Home</a>
+      <a href="services.html">Barangay Services</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <a href="makerequest.html" class="btn">Request a Document</a>
+  </header>
+
+  <section class="page-hero">
+    <h1>Request a Document</h1>
+    <p>Punan ang form. Fictional na data lang ang gamitin.</p>
+  </section>
+
+  <section class="content wide">
+    <form class="form-card" action="status.html#submitted">
+
+      <h2>1. Document Details</h2>
+      <div class="form-grid">
+        <label>Document type
+          <select required>
+            <option value="">-- Select document --</option>
+            <option>Barangay Clearance</option>
+            <option>Business Permit</option>
+            <option>Complaint</option>
+            <option>Blotter</option>
+            <option>Special Permit</option>
+            <option>Barangay Certificate</option>
+          </select>
+        </label>
+        <label>Number of copies
+          <input type="number" min="1" max="5" value="1" required>
+        </label>
+        <label class="full">Purpose
+          <select required>
+            <option value="">-- Select purpose --</option>
+            <option>Employment</option>
+            <option>School requirement</option>
+            <option>Scholarship or assistance</option>
+            <option>Government ID application</option>
+            <option>Others</option>
+          </select>
+        </label>
+      </div>
+
+      <h2>2. Personal Information</h2>
+      <div class="form-grid">
+        <label>First name
+          <input placeholder="Juan" required>
+        </label>
+        <label>Middle name
+          <input placeholder="Dela">
+        </label>
+        <label>Last name
+          <input placeholder="Sample" required>
+        </label>
+        <label>Birthdate
+          <input type="date" required>
+        </label>
+        <label>Sex
+          <select required>
+            <option value="">-- Select --</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </label>
+        <label>Civil status
+          <select required>
+            <option value="">-- Select --</option>
+            <option>Single</option>
+            <option>Married</option>
+            <option>Widowed</option>
+            <option>Separated</option>
+          </select>
+        </label>
+      </div>
+
+      <h2>3. Contact and Address</h2>
+      <div class="form-grid">
+        <label>Mobile number
+          <input type="tel" placeholder="0900-000-0000" required>
+        </label>
+        <label>Email address
+          <input type="email" placeholder="juan@sample.test">
+        </label>
+        <label class="full">House no. and street
+          <input placeholder="Block 0, Sample Street" required>
+        </label>
+        <label>Purok or zone
+          <input placeholder="Zone 1" required>
+        </label>
+        <label>Years of residency
+          <input type="number" min="0" placeholder="5" required>
+        </label>
+      </div>
+
+      <h2>4. Verification and Release</h2>
+      <div class="form-grid">
+        <label>Valid ID type
+          <select required>
+            <option value="">-- Select ID --</option>
+            <option>National ID</option>
+            <option>Driver's License</option>
+            <option>Passport</option>
+            <option>Student ID</option>
+          </select>
+        </label>
+        <label>ID number
+          <input placeholder="Sample ID 0000" required>
+        </label>
+        <label class="full">Upload a photo of your ID
+          <input type="file" accept="image/*,.pdf">
+        </label>
+        <label>Claim method
+          <select required>
+            <option value="">-- Select --</option>
+            <option>Pick up at barangay hall</option>
+            <option>Home delivery</option>
+          </select>
+        </label>
+        <label>Preferred pick-up date
+          <input type="date">
+        </label>
+      </div>
+
+      <label class="check">
+        <input type="checkbox" required>
+        I confirm that the information above is true and correct.
+      </label>
+
+      <div class="form-actions">
+        <button class="btn">Submit Request</button>
+        <a href="home.html" class="btn btn-secondary">Cancel</a>
+      </div>
+
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div>
+      <strong>🌲 Brgy. Sampaguita</strong>
+      <p>Sample barangay para sa UI prototype.</p>
+    </div>
+    <div>
+      <strong>Quick Links</strong>
+      <p><a href="home.html">Home</a> · <a href="makerequest.html">Request</a> · <a href="status.html">My Requests</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track My Request - Barangay Sampaguita</title>
+  <link rel="stylesheet" href="general.css">
+  <link rel="stylesheet" href="status.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="home.html" class="logo">🌲 Brgy. Sampaguita</a>
+    <nav class="menu">
+      <a href="home.html">Home</a>
+      <a href="services.html">Barangay Services</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <a href="request.html" class="btn">Request a Document</a>
+  </header>
+
+  <section class="page-hero">
+    <h1>Track My Request</h1>
+    <p>Ilagay ang reference number para makita ang status</p>
+  </section>
+
+  <section class="content wide">
+
+    <div id="submitted" class="message">
+      <b>Request submitted!</b> Ang reference number mo ay <b>REQ-004</b>. Status: Pending. (Sample lang)
+    </div>
+
+    <form class="form-card track-box" action="status.html#result">
+      <label>Reference number
+        <input placeholder="REQ-001" required>
+      </label>
+      <button class="btn">Track</button>
+    </form>
+
+    <div id="result" class="result">
+      <div class="form-card">
+        <div class="result-head">
+          <div>
+            <h2>REQ-001 · Barangay Clearance</h2>
+            <p>Submitted on Dec 10 · 1 copy · Purpose: Employment</p>
+          </div>
+          <span class="badge badge-pending">Pending</span>
+        </div>
+
+        <ol class="timeline">
+          <li class="done"><b>Submitted</b><span>Dec 10, 9:00 AM</span></li>
+          <li class="current"><b>Under Review</b><span>Staff is checking your details</span></li>
+          <li><b>Approved</b><span>Waiting for approval</span></li>
+          <li><b>Ready for Pick-up</b><span>Pick up at barangay hall</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <h2>My Recent Requests</h2>
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Ref No.</th>
+            <th>Document</th>
+            <th>Date</th>
+            <th>Status</th>
+          </tr>
+          <tr>
+            <td>REQ-001</td>
+            <td>Barangay Clearance</td>
+            <td>Dec 10</td>
+            <td><span class="badge badge-pending">Pending</span></td>
+          </tr>
+          <tr>
+            <td>REQ-002</td>
+            <td>Certificate of Residency</td>
+            <td>Dec 7</td>
+            <td><span class="badge badge-approved">Approved</span></td>
+          </tr>
+          <tr>
+            <td>REQ-003</td>
+            <td>Certificate of Indigency</td>
+            <td>Dec 2</td>
+            <td><span class="badge badge-released">Released</span></td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    <div>
+      <strong>🌲 Brgy. Sampaguita</strong>
+      <p>Sample barangay para sa UI prototype.</p>
+    </div>
+    <div>
+      <strong>Quick Links</strong>
+      <p><a href="home.html">Home</a> · <a href="request.html">Request</a> · <a href="status.html">My Requests</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
