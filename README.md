@@ -1,8 +1,9 @@
 # Barangay System: UI Prototype
 
+**Group:** 3
 **Name(s):** [John Vilmar Amarille
               Rodel P. Estorco]
-**Section:** [Your section here]
+**Section:** [BSIT-3A]
 **Barangay:** Brgy. Sampaguita (fictional)
 
 A web-based UI prototype showing how **residents** request barangay documents and track them, and how **barangay staff** review those requests. It is a prototype only: forms do not save anything, there is no database or backend, and all names, records, and numbers are fictional sample data.
