@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff Panel - Barangay Sampaguita</title>
+  <link rel="stylesheet" href="general.css">
+  <link rel="stylesheet" href="staff.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="home.html" class="logo">🌲 Brgy. Sampaguita</a>
+    <span class="s-title">Staff Panel</span>
+    <a href="stafflogin.html" class="btn">Log out</a>
+  </header>
+
+  <section class="content wide">
+
+    <div id="s-toast" class="s-toast" role="status" aria-live="polite" hidden></div>
+
+    <div class="s-stats" id="s-stats"></div>
+
+    <div class="form-card">
+      <div class="s-filters">
+        <label>Search
+          <input id="s-search" type="search" placeholder="Ref no. o pangalan">
+        </label>
+        <label>Status
+          <select id="s-status">
+            <option value="">All</option>
+            <option>Pending</option>
+            <option>Approved</option>
+            <option>Released</option>
+            <option>Rejected</option>
+          </select>
+        </label>
+        <label>Document
+          <select id="s-doc">
+            <option value="">All</option>
+            <option>Barangay Clearance</option>
+            <option>Business Permit</option>
+            <option>Complaint</option>
+            <option>Blotter</option>
+            <option>Special Permit</option>
+            <option>Barangay Certificate</option>
+            <option>Certificate of Residency</option>
+            <option>Certificate of Indigency</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="table-wrap">
+        <table class="s-table">
+          <thead>
+            <tr><th>Ref No.</th><th>Resident</th><th>Document</th><th>Date</th><th>Status</th><th>Action</th></tr>
+          </thead>
+          <tbody id="s-body"></tbody>
+        </table>
+      </div>
+      <p id="s-empty" class="s-empty" hidden>Walang request na tumutugma sa filter.</p>
+    </div>
+  </section>
+
+  <dialog id="s-dialog" class="s-dialog" aria-labelledby="s-d-title">
+    <div class="s-d-head">
+      <h2 id="s-d-title"></h2>
+      <button type="button" class="s-close" id="s-close" aria-label="Close">✕</button>
+    </div>
+    <dl class="s-d-list" id="s-d-list"></dl>
+    <div class="s-d-status">Status: <span id="s-d-badge"></span></div>
+    <div class="s-d-actions">
+      <button type="button" class="btn" id="s-approve">Approve</button>
+      <button type="button" class="btn" id="s-release">Mark as Released</button>
+      <button type="button" class="btn btn-secondary" id="s-reject">Reject</button>
+    </div>
+    <p class="s-note">Simulated lang ito. Walang sine-save na data.</p>
+  </dialog>
+
+  <footer class="footer">
+
+    <div class="footer-top">
+      <h2>Stay Updated with Brgy. Sampaguita</h2>
+      <p>Get the latest updates on barangay announcements and services</p>
+    </div>
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-logo">🌲</div>
+        <p>Empowering barangays through digital services. A sample platform designed to make barangay transactions easier.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="services.html">Barangay Clearances</a></li>
+          <li><a href="services.html">Business Permits</a></li>
+          <li><a href="services.html">Blotters</a></li>
+          <li><a href="services.html">Complaints</a></li>
+          <li><a href="services.html">Special Permits</a></li>
+          <li><a href="services.html">Barangay Certificate</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Get in Touch</h4>
+        <p>✉️ info@sample-barangay.test</p>
+        <p>📞 0900-000-0000</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright © 2026, Brgy. Sampaguita. Sample prototype only.</p>
+      <p><a href="about.html">Terms &amp; Conditions</a><span>|</span><a href="about.html">Privacy Policy</a></p>
+    </div>
+
+  </footer>
+
+  <script src="staff.js"></script>
+</body>
+</html>

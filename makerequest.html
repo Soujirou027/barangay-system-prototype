@@ -15,10 +15,12 @@
     <nav class="menu">
       <a href="home.html">Home</a>
       <a href="services.html">Barangay Services</a>
+      <a href="officials.html">Officials</a>
       <a href="about.html">About Us</a>
       <a href="contact.html">Contact Us</a>
+      <a href="announcement.html">Announcements</a>
     </nav>
-    <a href="makerequest.html" class="btn">Request a Document</a>
+    <a href="stafflogin.html" class="btn">Staff Login</a>
   </header>
 
   <section class="page-hero">
@@ -27,26 +29,27 @@
   </section>
 
   <section class="content wide">
-    <form class="form-card" action="status.html#submitted">
+    <form class="form-card" action="confirmation.html" autocomplete="off">
 
       <h2>1. Document Details</h2>
       <div class="form-grid">
         <label>Document type
-          <select required>
+          <select name="service" required>
             <option value="">-- Select document --</option>
             <option>Barangay Clearance</option>
             <option>Business Permit</option>
             <option>Complaint</option>
             <option>Blotter</option>
             <option>Special Permit</option>
-            <option>Barangay Certificate</option>
+            <option>Certificate of Residency</option>
+            <option>Certificate of Indigency</option>
           </select>
         </label>
         <label>Number of copies
-          <input type="number" min="1" max="5" value="1" required>
+          <input type="number" name="copies" min="1" max="5" value="1" required>
         </label>
         <label class="full">Purpose
-          <select required>
+          <select name="purpose" required>
             <option value="">-- Select purpose --</option>
             <option>Employment</option>
             <option>School requirement</option>
@@ -60,13 +63,13 @@
       <h2>2. Personal Information</h2>
       <div class="form-grid">
         <label>First name
-          <input placeholder="Juan" required>
+          <input name="first" placeholder="Juan" required>
         </label>
         <label>Middle name
-          <input placeholder="Dela">
+          <input name="middle" placeholder="Dela">
         </label>
         <label>Last name
-          <input placeholder="Sample" required>
+          <input name="last" placeholder="Sample" required>
         </label>
         <label>Birthdate
           <input type="date" required>
@@ -107,8 +110,7 @@
           <input type="number" min="0" placeholder="5" required>
         </label>
       </div>
-
-      <h2>4. Verification and Release</h2>
+            <h2>4. Verification and Release</h2>
       <div class="form-grid">
         <label>Valid ID type
           <select required>
@@ -125,16 +127,17 @@
         <label class="full">Upload a photo of your ID
           <input type="file" accept="image/*,.pdf">
         </label>
-        <label>Claim method
-          <select required>
+        <label class="claim-field">Claim method
+          <select id="claim-method" required>
             <option value="">-- Select --</option>
             <option>Pick up at barangay hall</option>
             <option>Home delivery</option>
           </select>
         </label>
-        <label>Preferred pick-up date
+        <label class="claim-field">Preferred pick-up date
           <input type="date">
         </label>
+        <p class="claim-note" id="claim-note" hidden>Para sa Blotter at Complaint, hindi kailangan ang claim method at pick-up date. Makikipag-ugnayan ang barangay sa iyo.</p>
       </div>
 
       <label class="check">
@@ -151,14 +154,62 @@
   </section>
 
   <footer class="footer">
-    <div>
-      <strong>🌲 Brgy. Sampaguita</strong>
-      <p>Sample barangay para sa UI prototype.</p>
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <strong>🌲 Brgy. Sampaguita</strong>
+        <p>Sample barangay para sa UI prototype. Mabilis at madaling serbisyo para sa mga residente.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="officials.html">Officials</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="hotlines">
+        <h4>Emergency Hotlines</h4>
+        <ul>
+          <li><b>National Emergency</b> <span>911</span></li>
+          <li><b>Police (PNP)</b> <span>117 · (02) 8722-0650</span></li>
+          <li><b>Fire (BFP NCR)</b> <span>(02) 8426-0246 · (02) 8426-0219</span></li>
+          <li><b>Hospital / Ambulance (Red Cross)</b> <span>143</span></li>
+        </ul>
+      </div>
+
     </div>
-    <div>
-      <strong>Quick Links</strong>
-      <p><a href="home.html">Home</a> · <a href="makerequest.html">Request</a> · <a href="status.html">My Requests</a></p>
+
+    <div class="footer-bottom">
+      Copyright © 2026 Brgy. Sampaguita. Sample prototype only.
     </div>
+
+      <script>
+    var service = document.querySelector('select[name="service"]');
+    var claimFields = document.querySelectorAll(".claim-field");
+    var claimMethod = document.getElementById("claim-method");
+    var claimNote = document.getElementById("claim-note");
+
+    function toggleClaim() {
+      var skip = service.value === "Blotter" || service.value === "Complaint";
+      claimFields.forEach(function (f) { f.hidden = skip; });
+      claimNote.hidden = !skip;
+      claimMethod.required = !skip;
+    }
+
+    service.addEventListener("change", toggleClaim);
+    toggleClaim();
+
+      if (service === "Blotter" || service === "Complaint") {
+    document.getElementById("cf-next").textContent = "Makikipag-ugnayan ang barangay sa iyo. Gamitin ang reference number para i-track ito.";
+  }
+  </script>
+
   </footer>
 
 </body>

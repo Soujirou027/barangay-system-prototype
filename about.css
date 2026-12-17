@@ -1,4 +1,3 @@
-/* Page banner */
 .page-hero {
   text-align: center;
   padding: 56px 24px;
@@ -16,7 +15,6 @@
   color: #d9e6dc;
 }
 
-/* Text */
 .content {
   max-width: 720px;
   margin: 0 auto;
@@ -27,7 +25,6 @@
   color: var(--forest);
 }
 
-/* Two cards side by side */
 .content:has(> h2) {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -74,7 +71,6 @@
   border-radius: 0 0 12px 12px;
 }
 
-/* Stack the cards on small screens */
 @media (max-width: 700px) {
   .content:has(> h2) {
     grid-template-columns: 1fr;

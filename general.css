@@ -22,18 +22,24 @@ a {
   color: var(--pine);
 }
 
-/* Header */
 .topbar {
   position: sticky;
   top: 0;
   z-index: 10;
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   gap: 12px;
   padding: 14px 40px;
   background: var(--forest);
+}
+
+.topbar .btn {
+  justify-self: end;
+}
+
+.menu {
+  justify-content: center;
 }
 
 .logo {
@@ -63,7 +69,6 @@ a {
   font-weight: 600;
 }
 
-/* Buttons */
 .btn {
   display: inline-block;
   background: var(--moss);
@@ -90,4 +95,33 @@ a {
 
 .btn-outline:hover {
   background: rgba(255, 255, 255, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--forest);
+  background: var(--moss);
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(27, 58, 42, 0.3);
+  transition: background 0.25s, transform 0.25s;
+}
+
+.back-to-top:hover {
+  background: #a3c94a;
+  transform: translateY(-3px);
 }

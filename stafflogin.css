@@ -1,0 +1,100 @@
+.sl-page{
+  min-height: 100vh;
+  background: #eef3ea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+.sl-wrap{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 440px;
+}
+
+.sl-tagline{
+  margin: 0;
+  text-align: center;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  color: #33463b;
+}
+
+.sl-card{
+  width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px 24px 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.1), 0 8px 24px rgba(27,58,43,.15);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sl-brand{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.sl-logo{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  font-size: 40px;
+  background: linear-gradient(135deg, #2d5a3d, #8db33a);
+  border: 3px solid #1b3a2b;
+  border-radius: 50%;
+}
+.sl-title{margin: 0; font-size: 1.6rem; font-weight: 800; color: #1b3a2b; line-height: 1.2; text-align: center}
+
+.sl-input{
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 1.05rem;
+  border: 1px solid #c9d6cc;
+  border-radius: 8px;
+  background: #fff;
+  color: #1b3a2b;
+}
+.sl-input:focus{outline: none; border-color: #8db33a; box-shadow: 0 0 0 3px rgba(141,179,58,.3)}
+.sl-login{
+  width: 100%;
+  padding: 13px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+  background: #1b3a2b;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.sl-login:hover{background: #25513a}
+.sl-login:focus-visible{outline: 3px solid #8db33a; outline-offset: 2px}
+.sl-forgot{text-align: center; color: #4f7a1f; font-size: .95rem; text-decoration: none}
+.sl-forgot:hover{text-decoration: underline}
+.sl-line{border: 0; border-top: 1px solid #dbe5dd; margin: 4px 0; width: 100%}
+.sl-back{
+  align-self: center;
+  padding: 12px 22px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #1b3a2b;
+  background: #8db33a;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.sl-back:hover{background: #7fa32f}
+.sl-note{margin: 2px 0 0; text-align: center; font-size: .8rem; color: #6b7d72}
+
+@media (max-width: 480px){
+  .sl-tagline{font-size: 1.05rem}
+  .sl-title{font-size: 1.4rem}
+}

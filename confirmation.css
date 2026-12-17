@@ -1,0 +1,84 @@
+.cf-card {
+  text-align: center;
+}
+
+.cf-check {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background: var(--moss);
+  color: var(--forest);
+  font-size: 34px;
+  font-weight: bold;
+  line-height: 64px;
+}
+
+.form-card.cf-card h2 {
+  margin: 0 0 16px;
+  border-bottom: 0;
+}
+
+.cf-ref-label {
+  margin: 0;
+  color: #55655b;
+}
+
+.cf-ref {
+  margin: 4px 0;
+  font-size: 40px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: var(--forest);
+}
+
+.cf-sample {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: #6b7b71;
+}
+
+.cf-list {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 10px 16px;
+  max-width: 520px;
+  margin: 0 auto 28px;
+  text-align: left;
+  padding: 18px;
+  background: var(--cream);
+  border-radius: 10px;
+}
+
+.cf-list dt {
+  color: #55655b;
+}
+
+.cf-list dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.cf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.cf-secondary {
+  background: transparent;
+  color: var(--forest);
+  border: 2px solid var(--forest);
+  padding: 10px 20px;
+}
+
+.cf-secondary:hover {
+  background: var(--cream);
+}
+
+@media (max-width: 560px) {
+  .cf-list {
+    grid-template-columns: 1fr;
+  }
+}

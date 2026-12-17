@@ -1,4 +1,3 @@
-/* Page banner */
 .page-hero {
   text-align: center;
   padding: 56px 24px;
@@ -16,7 +15,6 @@
   color: #d9e6dc;
 }
 
-/* Contact form */
 .content {
   max-width: 720px;
   margin: 0 auto;
@@ -54,7 +52,6 @@
   font-size: 15px;
 }
 
-/* Sent message */
 .message {
   display: none;
   background: #e8f3d6;
