@@ -2,7 +2,10 @@
 
 **Group:** 3
 **Name(s):** [John Vilmar Amarille
-              Rodel P. Estorco]
+              Rodel P. Estorco
+              Nico Marlon Encisa
+              Lester Soriano
+              Salic Mamao]
 **Section:** [BSIT-3A]
 **Barangay:** Brgy. Sampaguita (fictional)
 
